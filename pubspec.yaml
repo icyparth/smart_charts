@@ -1,0 +1,19 @@
+name: smart_charts
+description: On-device charts from Uploaded tabular data.
+publish_to: none
+version: 0.3.0+3
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.0.0
+  file_picker: ^10.3.10
+  csv: 8.0.0
+  fl_chart: ^1.2.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
